@@ -258,3 +258,68 @@ openai = pulse.wrap_openai(OpenAI())
 **Tech:** FastAPI · Next.js · PostgreSQL · Redis · recharts · Python SDK (pip-installable) · z-score anomaly detection
 
 > 💡 **Why this matters:** I don't just build AI features — I build the infrastructure to *run AI features at scale*.
+
+---
+
+## 🛡️ GuardBench
+
+### *"If you're not running evaluations, you're flying blind."*
+
+**An automated evaluation and regression testing framework for LLM applications.** Define test suites, run them on every prompt change, detect drift, and block regressions before they reach users.
+
+<table>
+<tr>
+<td width="50%">
+
+**What You'll See:**
+
+- 📋 **Eval Datasets** — Structured Q&A pairs with expected answers, context, and difficulty ratings
+- 📏 **Metrics Engine** — Faithfulness, relevance, correctness, hallucination rate — all scored 0–1
+- 🧑‍⚖️ **LLM-as-Judge** — Complex metrics evaluated by a separate judge model with rubrics
+- 📉 **Drift Detector** — Compare current run vs baseline, flag regressions > 5% on any metric
+- 🚦 **CI/CD Gate** — Fail the pipeline if evals regress — no broken prompts in production
+- 📊 **Historical Dashboard** — Eval scores over time, drill-down into individual cases, trend analysis
+
+</td>
+<td width="50%">
+
+**The Eval Pipeline:**
+
+```
+Prompt Change
+     │
+     ▼
+┌─────────────┐
+│  Run Eval    │  20+ test cases
+│  Suite       │  per dataset
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│  Compute     │  Faithfulness
+│  Metrics     │  Relevance
+│              │  Correctness
+│              │  Hallucination
+└──────┬──────┘
+       │
+       ▼
+┌─────────────┐
+│  Drift       │  Compare vs
+│  Detection   │  baseline
+└──────┬──────┘
+       │
+   ┌───┴───┐
+   │       │
+  PASS    FAIL → Block Deploy
+   │
+   ▼
+  Ship ✅
+```
+
+</td>
+</tr>
+</table>
+
+**Tech:** FastAPI · Next.js · RAGAS · DeepEval · LLM-as-Judge · PostgreSQL · GitHub Actions integration
+
+> 💡 **Why this matters:** Models drift. Providers update behavior. Prompts break. I catch it *before* users do.
