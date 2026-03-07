@@ -103,6 +103,14 @@ graph TB
 
 **Tech:** FastAPI · Next.js · tiktoken · HuggingFace Transformers · Three.js · GPT-2 (local) · OpenAI logprobs
 
+<details>
+<summary><strong>🎬 Watch the Demo</strong></summary>
+<br>
+
+https://github.com/ermiahp/AI-Portfolio/raw/main/TokenScope/Demo.mov
+
+</details>
+
 > 💡 **Why this matters:** I don't just call APIs — I understand the transformer architecture well enough to *teach it visually*.
 
 ---
