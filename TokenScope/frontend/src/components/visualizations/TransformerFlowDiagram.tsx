@@ -72,7 +72,7 @@ export default function TransformerFlowDiagram({
                 y1={y - gap}
                 x2={x + boxW / 2}
                 y2={y}
-                stroke="#374151"
+                className="stroke-border"
                 strokeWidth={1.5}
                 markerEnd="url(#arrowhead)"
               />
@@ -97,8 +97,8 @@ export default function TransformerFlowDiagram({
               width={boxW}
               height={boxH}
               rx={8}
-              fill={isActive ? color + "30" : "#1F293740"}
-              stroke={isActive ? color : "#374151"}
+              fill={isActive ? color + "30" : "var(--viz-box-fill)"}
+              stroke={isActive ? color : "var(--viz-box-stroke)"}
               strokeWidth={isActive ? 2 : 1}
               animate={isActive ? { filter: "drop-shadow(0 0 6px " + color + ")" } : {}}
             />
@@ -108,7 +108,7 @@ export default function TransformerFlowDiagram({
               x={x + boxW / 2}
               y={y + 20}
               textAnchor="middle"
-              fill={isActive ? color : "#D1D5DB"}
+              fill={isActive ? color : "var(--viz-text)"}
               fontSize={11}
               fontWeight={isActive ? "bold" : "normal"}
             >
@@ -120,7 +120,7 @@ export default function TransformerFlowDiagram({
               x={x + boxW / 2}
               y={y + 38}
               textAnchor="middle"
-              fill="#6B7280"
+              fill="var(--viz-text-dim)"
               fontSize={9}
               fontFamily="monospace"
             >
@@ -133,7 +133,7 @@ export default function TransformerFlowDiagram({
       {/* Arrow marker */}
       <defs>
         <marker id="arrowhead" markerWidth="6" markerHeight="4" refX="6" refY="2" orient="auto">
-          <polygon points="0 0, 6 2, 0 4" fill="#374151" />
+          <polygon points="0 0, 6 2, 0 4" fill="var(--viz-box-stroke)" />
         </marker>
       </defs>
     </svg>

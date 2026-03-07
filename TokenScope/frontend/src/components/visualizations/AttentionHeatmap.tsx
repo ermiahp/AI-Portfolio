@@ -51,7 +51,7 @@ export default function AttentionHeatmap({ tokens, weights }: AttentionHeatmapPr
     }
 
     // Draw labels
-    ctx.fillStyle = "#9CA3AF";
+    ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue("--viz-label").trim() || "#9CA3AF";
     ctx.font = `${Math.min(11, cellSize * 0.35)}px monospace`;
 
     // Top labels (rotated)

@@ -33,23 +33,23 @@ export default function EntropyGraph({ tokens }: EntropyGraphProps) {
     <div className="relative">
       <svg viewBox={`0 0 ${width} ${height}`} className="w-full" preserveAspectRatio="xMidYMid meet">
         {/* Y axis */}
-        <line x1={padX} y1={padY} x2={padX} y2={padY + plotH} stroke="#374151" strokeWidth={1} />
+        <line x1={padX} y1={padY} x2={padX} y2={padY + plotH} stroke="var(--viz-axis)" strokeWidth={1} />
         {/* X axis */}
-        <line x1={padX} y1={padY + plotH} x2={padX + plotW} y2={padY + plotH} stroke="#374151" strokeWidth={1} />
+        <line x1={padX} y1={padY + plotH} x2={padX + plotW} y2={padY + plotH} stroke="var(--viz-axis)" strokeWidth={1} />
 
         {/* Y labels */}
-        <text x={padX - 5} y={padY + 4} textAnchor="end" fill="#6B7280" fontSize={9}>
+        <text x={padX - 5} y={padY + 4} textAnchor="end" fill="var(--viz-text-dim)" fontSize={9}>
           {maxEntropy.toFixed(1)}
         </text>
-        <text x={padX - 5} y={padY + plotH + 4} textAnchor="end" fill="#6B7280" fontSize={9}>
+        <text x={padX - 5} y={padY + plotH + 4} textAnchor="end" fill="var(--viz-text-dim)" fontSize={9}>
           0
         </text>
-        <text x={padX - 5} y={padY + plotH / 2 + 4} textAnchor="end" fill="#6B7280" fontSize={9}>
+        <text x={padX - 5} y={padY + plotH / 2 + 4} textAnchor="end" fill="var(--viz-text-dim)" fontSize={9}>
           {(maxEntropy / 2).toFixed(1)}
         </text>
 
         {/* Grid lines */}
-        <line x1={padX} y1={padY + plotH / 2} x2={padX + plotW} y2={padY + plotH / 2} stroke="#1F2937" strokeWidth={0.5} strokeDasharray="4" />
+        <line x1={padX} y1={padY + plotH / 2} x2={padX + plotW} y2={padY + plotH / 2} stroke="var(--viz-grid)" strokeWidth={0.5} strokeDasharray="4" />
 
         {/* Area fill */}
         <polygon
@@ -81,7 +81,7 @@ export default function EntropyGraph({ tokens }: EntropyGraphProps) {
             cy={p.y}
             r={hoveredIndex === i ? 5 : 3}
             fill={hoveredIndex === i ? "#8B5CF6" : "#3B82F6"}
-            stroke="#0B0F1A"
+            stroke="var(--viz-bg)"
             strokeWidth={1}
             onMouseEnter={() => setHoveredIndex(i)}
             onMouseLeave={() => setHoveredIndex(null)}
@@ -96,7 +96,7 @@ export default function EntropyGraph({ tokens }: EntropyGraphProps) {
             x={p.x}
             y={padY + plotH + 15}
             textAnchor="middle"
-            fill="#6B7280"
+            fill="var(--viz-text-dim)"
             fontSize={Math.min(8, plotW / tokens.length - 1)}
             transform={`rotate(45, ${p.x}, ${padY + plotH + 15})`}
           >
