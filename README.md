@@ -205,3 +205,56 @@ WORKFLOW ◄──────────────────► AGENT
 **Tech:** FastAPI · Next.js · Custom ReAct Loop (no LangChain) · Tavily Search · asyncio · LLM-as-Judge
 
 > 💡 **Why this matters:** I built the agent from scratch and I know *when not to use it* — that's the senior engineering signal.
+
+---
+
+## 📡 PulseAI
+
+### *"AI is becoming infrastructure. Infrastructure needs monitoring."*
+
+**A full LLM observability platform with a Python SDK, real-time dashboards, anomaly detection, and model A/B comparison.** Think Datadog, but for LLM calls.
+
+<table>
+<tr>
+<td width="50%">
+
+**What You'll See:**
+
+- 📦 **Python SDK** — `@pulse_track` decorator or `client.wrap_openai()` — zero-code instrumentation
+- 💰 **Cost Analytics** — Real-time cost by model/app/user, budget alerts, monthly projections
+- ⏱️ **Latency Explorer** — p50/p95/p99 trends, time-to-first-token, latency vs input length scatter
+- 📈 **Token Trends** — Input vs output ratios, prompt inflation detection, efficiency scoring
+- 🔄 **Model A/B** — Same prompts across models, cost-quality tradeoff analysis, switch recommendations
+- 🚨 **Anomaly Alerts** — Auto-detect cost spikes, latency degradation, error bursts via z-score analysis
+- 👍 **Feedback Loop** — Thumbs up/down correlated with model, prompt version, and retrieval quality
+
+</td>
+<td width="50%">
+
+**SDK Usage:**
+
+```python
+from pulseai import PulseClient, pulse_track
+
+pulse = PulseClient(
+    api_key="pk_...",
+    app_name="my-app"
+)
+
+# Option 1: Decorator
+@pulse_track(pulse)
+def ask_claude(prompt):
+    return anthropic.messages.create(...)
+
+# Option 2: Wrapper (zero changes)
+openai = pulse.wrap_openai(OpenAI())
+# Every call auto-tracked!
+```
+
+</td>
+</tr>
+</table>
+
+**Tech:** FastAPI · Next.js · PostgreSQL · Redis · recharts · Python SDK (pip-installable) · z-score anomaly detection
+
+> 💡 **Why this matters:** I don't just build AI features — I build the infrastructure to *run AI features at scale*.
