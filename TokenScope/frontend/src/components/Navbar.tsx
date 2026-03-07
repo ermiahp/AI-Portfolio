@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Menu, Github, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
+import ThemeToggle from "@/components/ThemeToggle";
 import { useState } from "react";
 
 const navLinks = [
@@ -41,11 +42,11 @@ export default function Navbar() {
               </Button>
             </Link>
           ))}
+          <ThemeToggle />
           <a
             href="https://github.com/ermiahp"
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-2"
           >
             <Button variant="ghost" size="icon" className="h-8 w-8">
               <Github className="h-4 w-4" />
@@ -73,6 +74,9 @@ export default function Navbar() {
                     </Button>
                   </Link>
                 ))}
+                <div className="pt-2 border-t border-border">
+                  <ThemeToggle />
+                </div>
               </div>
             </SheetContent>
           </Sheet>
