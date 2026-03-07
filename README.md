@@ -59,3 +59,48 @@ Every project is **standalone and deployable**, but together they form a complet
 │   └────────────────────────────────────────────────────────────┘    │
 └─────────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+## 🔬 TokenScope
+
+### *"If you can't explain next-token prediction, you're building on vibes."*
+
+**An interactive visualizer that shows what actually happens when you call an LLM** — tokenization, embeddings in 3D space, attention heatmaps, feed-forward flows, and next-token probability distributions.
+
+<table>
+<tr>
+<td width="50%">
+
+**What You'll See:**
+
+- 🔤 **Tokenizer Playground** — Type text, watch BPE break it into subword tokens with IDs and cost estimates
+- 🌐 **Embedding Space** — 3D scatter plot of token embeddings with semantic clustering
+- 🔥 **Attention Heatmap** — Interactive grid showing which tokens attend to which
+- 📊 **Probability Viewer** — Top-k next-token candidates at each generation step
+- 🌡️ **Temperature Lab** — Same prompt at temp 0, 0.5, 1.0, 1.5 — watch distributions shift
+
+</td>
+<td width="50%">
+
+**Architecture:**
+
+```mermaid
+graph TB
+    A[Prompt Input] --> B[Tokenizer Engine]
+    A --> C[Embedding Generator]
+    A --> D[Attention Extractor]
+    A --> E[LogProb Analyzer]
+    B --> F[Token Chips View]
+    C --> G[3D Scatter Plot]
+    D --> H[Heatmap Grid]
+    E --> I[Probability Bars]
+```
+
+</td>
+</tr>
+</table>
+
+**Tech:** FastAPI · Next.js · tiktoken · HuggingFace Transformers · Three.js · GPT-2 (local) · OpenAI logprobs
+
+> 💡 **Why this matters:** I don't just call APIs — I understand the transformer architecture well enough to *teach it visually*.
