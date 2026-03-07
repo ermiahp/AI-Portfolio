@@ -156,3 +156,52 @@ graph TB
 **Tech:** FastAPI · Next.js · Qdrant · PostgreSQL · sentence-transformers · ms-marco-MiniLM · tiktoken · PyMuPDF
 
 > 💡 **Why this matters:** When the RAG gives a wrong answer, I don't guess — I open the debugger and trace exactly where retrieval broke down.
+
+---
+
+## ⚡ FlowForge
+
+### *"Most companies say 'we need an agent.' What they usually need is a controlled workflow."*
+
+**A platform that analyzes tasks, recommends the right execution strategy, and proves it with data** — running the same task through a Workflow, Constrained Agent, and Full Agent side by side.
+
+<table>
+<tr>
+<td width="50%">
+
+**What You'll See:**
+
+- 🧠 **Task Classifier** — Scores tasks on determinism, tool diversity, step predictability, error tolerance, creativity
+- 📊 **Radar Chart** — Visual breakdown of why a task maps to a specific strategy
+- ⚙️ **Workflow Engine** — DAG-based deterministic execution with validation gates and rollback
+- 🤖 **Constrained Agent** — ReAct loop with guardrails: max iterations, budget caps, tool restrictions
+- 🚀 **Full Agent** — Unconstrained ReAct with dynamic planning and self-correction
+- 🏁 **Three-Way Comparison** — Same task, all 3 strategies, real numbers: cost, latency, steps, quality
+
+</td>
+<td width="50%">
+
+**The Core Insight:**
+
+```
+WORKFLOW ◄──────────────────► AGENT
+(deterministic)            (autonomous)
+
+ ✅ Predictable cost         ✅ Flexible
+ ✅ Fast                     ✅ Creative
+ ✅ Reliable                 ✅ Self-correcting
+ ❌ Rigid                    ❌ Expensive
+ ❌ Limited                  ❌ Unpredictable
+
+     80% of tasks belong
+     on the LEFT side.
+     This project PROVES it.
+```
+
+</td>
+</tr>
+</table>
+
+**Tech:** FastAPI · Next.js · Custom ReAct Loop (no LangChain) · Tavily Search · asyncio · LLM-as-Judge
+
+> 💡 **Why this matters:** I built the agent from scratch and I know *when not to use it* — that's the senior engineering signal.
