@@ -31,3 +31,31 @@ The **leverage** — and the **compensation** — lives in the systems *around* 
 - How do you **debug** why the retriever pulled the wrong chunks?
 
 **These 5 projects answer those questions with running code, not blog posts.**
+
+---
+
+## Portfolio Architecture
+
+Every project is **standalone and deployable**, but together they form a complete AI engineering stack:
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        AI APPLICATION LAYER                        │
+│                                                                     │
+│   ┌──────────────┐    ┌──────────────┐    ┌──────────────────┐     │
+│   │  TokenScope   │    │   DocMind     │    │    FlowForge     │     │
+│   │  LLM          │    │   RAG         │    │    Agents vs     │     │
+│   │  Fundamentals │    │   Engine      │    │    Workflows     │     │
+│   └──────┬───────┘    └──────┬───────┘    └────────┬─────────┘     │
+│          │                   │                      │               │
+│   ┌──────▼───────────────────▼──────────────────────▼─────────┐    │
+│   │                     INFRASTRUCTURE LAYER                   │    │
+│   │                                                            │    │
+│   │   ┌──────────────┐              ┌──────────────────┐      │    │
+│   │   │   PulseAI     │              │    GuardBench     │      │    │
+│   │   │   LLM         │              │    Testing &      │      │    │
+│   │   │   Observability│              │    Evaluations    │      │    │
+│   │   └──────────────┘              └──────────────────┘      │    │
+│   └────────────────────────────────────────────────────────────┘    │
+└─────────────────────────────────────────────────────────────────────┘
+```
