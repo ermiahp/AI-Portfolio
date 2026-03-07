@@ -173,11 +173,11 @@ export default function TokenizerPage() {
               &ldquo;the&rdquo; become single tokens, while rare words get split into subword pieces.
             </p>
             <p>
-              The colors represent token types: <span className="text-blue-400">word starts</span>,{" "}
-              <span className="text-purple-400">subwords</span>,{" "}
-              <span className="text-orange-400">punctuation</span>,{" "}
-              <span className="text-emerald-400">numbers</span>, and{" "}
-              <span className="text-gray-400">whitespace</span>. Different tokenizers produce
+              The colors represent token types: <span className="text-blue-600 dark:text-blue-400">word starts</span>,{" "}
+              <span className="text-purple-600 dark:text-purple-400">subwords</span>,{" "}
+              <span className="text-orange-600 dark:text-orange-400">punctuation</span>,{" "}
+              <span className="text-emerald-600 dark:text-emerald-400">numbers</span>, and{" "}
+              <span className="text-gray-600 dark:text-gray-400">whitespace</span>. Different tokenizers produce
               different token counts for the same text, which affects cost and context window usage.
             </p>
           </WhatAmILookingAt>
