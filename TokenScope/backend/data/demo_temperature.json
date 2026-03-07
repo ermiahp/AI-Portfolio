@@ -1,0 +1,60 @@
+{
+  "prompt": "Once upon a time",
+  "results": {
+    "0.1": {
+      "prompt": "Once upon a time",
+      "generated_text": " in a land far away, there lived a wise old wizard who spent his days studying the ancient arts of magic. He was known throughout the kingdom for his wisdom and kindness.",
+      "tokens": [
+        {"token": " in", "logprob": -0.112, "probability": 0.894, "top_alternatives": [{"token": " in", "logprob": -0.112, "probability": 0.894}, {"token": ",", "logprob": -2.523, "probability": 0.080}], "entropy": 0.35},
+        {"token": " a", "logprob": -0.045, "probability": 0.956, "top_alternatives": [{"token": " a", "logprob": -0.045, "probability": 0.956}, {"token": " the", "logprob": -3.234, "probability": 0.039}], "entropy": 0.18},
+        {"token": " land", "logprob": -0.234, "probability": 0.791, "top_alternatives": [{"token": " land", "logprob": -0.234, "probability": 0.791}, {"token": " kingdom", "logprob": -1.812, "probability": 0.163}], "entropy": 0.52},
+        {"token": " far", "logprob": -0.067, "probability": 0.935, "top_alternatives": [{"token": " far", "logprob": -0.067, "probability": 0.935}, {"token": " of", "logprob": -2.945, "probability": 0.053}], "entropy": 0.25},
+        {"token": " away", "logprob": -0.012, "probability": 0.988, "top_alternatives": [{"token": " away", "logprob": -0.012, "probability": 0.988}, {"token": ",", "logprob": -4.523, "probability": 0.011}], "entropy": 0.06}
+      ]
+    },
+    "0.5": {
+      "prompt": "Once upon a time",
+      "generated_text": " in a land far away, there lived a young princess who dreamed of exploring the world beyond her castle walls. She spent her days reading books about distant lands.",
+      "tokens": [
+        {"token": " in", "logprob": -0.345, "probability": 0.708, "top_alternatives": [{"token": " in", "logprob": -0.345, "probability": 0.708}, {"token": ",", "logprob": -1.345, "probability": 0.260}], "entropy": 0.72},
+        {"token": " a", "logprob": -0.134, "probability": 0.875, "top_alternatives": [{"token": " a", "logprob": -0.134, "probability": 0.875}, {"token": " the", "logprob": -2.234, "probability": 0.107}], "entropy": 0.45},
+        {"token": " land", "logprob": -0.623, "probability": 0.536, "top_alternatives": [{"token": " land", "logprob": -0.623, "probability": 0.536}, {"token": " kingdom", "logprob": -1.234, "probability": 0.291}], "entropy": 1.05},
+        {"token": " far", "logprob": -0.234, "probability": 0.791, "top_alternatives": [{"token": " far", "logprob": -0.234, "probability": 0.791}, {"token": " of", "logprob": -1.812, "probability": 0.163}], "entropy": 0.58},
+        {"token": " away", "logprob": -0.034, "probability": 0.967, "top_alternatives": [{"token": " away", "logprob": -0.034, "probability": 0.967}, {"token": ",", "logprob": -3.523, "probability": 0.030}], "entropy": 0.15}
+      ]
+    },
+    "1.0": {
+      "prompt": "Once upon a time",
+      "generated_text": " in a small village nestled between two great mountains, there lived a peculiar old clockmaker whose creations seemed to have a life of their own.",
+      "tokens": [
+        {"token": " in", "logprob": -0.523, "probability": 0.593, "top_alternatives": [{"token": " in", "logprob": -0.523, "probability": 0.593}, {"token": ",", "logprob": -1.245, "probability": 0.288}], "entropy": 1.12},
+        {"token": " a", "logprob": -0.182, "probability": 0.834, "top_alternatives": [{"token": " a", "logprob": -0.182, "probability": 0.834}, {"token": " the", "logprob": -2.345, "probability": 0.096}], "entropy": 0.65},
+        {"token": " small", "logprob": -1.234, "probability": 0.291, "top_alternatives": [{"token": " land", "logprob": -0.845, "probability": 0.430}, {"token": " small", "logprob": -1.234, "probability": 0.291}], "entropy": 1.78},
+        {"token": " village", "logprob": -0.456, "probability": 0.634, "top_alternatives": [{"token": " village", "logprob": -0.456, "probability": 0.634}, {"token": " town", "logprob": -1.345, "probability": 0.260}], "entropy": 1.02},
+        {"token": " nestled", "logprob": -1.523, "probability": 0.218, "top_alternatives": [{"token": " nestled", "logprob": -1.523, "probability": 0.218}, {"token": " near", "logprob": -1.812, "probability": 0.163}], "entropy": 1.85}
+      ]
+    },
+    "1.5": {
+      "prompt": "Once upon a time",
+      "generated_text": " beneath crimson skies where dragons played chess with wandering merchants, a peculiar turnip farmer discovered that his vegetables could sing opera.",
+      "tokens": [
+        {"token": " beneath", "logprob": -2.345, "probability": 0.096, "top_alternatives": [{"token": " in", "logprob": -0.845, "probability": 0.430}, {"token": " beneath", "logprob": -2.345, "probability": 0.096}], "entropy": 2.45},
+        {"token": " crimson", "logprob": -3.234, "probability": 0.039, "top_alternatives": [{"token": " a", "logprob": -0.523, "probability": 0.593}, {"token": " crimson", "logprob": -3.234, "probability": 0.039}], "entropy": 2.78},
+        {"token": " skies", "logprob": -1.234, "probability": 0.291, "top_alternatives": [{"token": " skies", "logprob": -1.234, "probability": 0.291}, {"token": " clouds", "logprob": -1.812, "probability": 0.163}], "entropy": 2.12},
+        {"token": " where", "logprob": -1.523, "probability": 0.218, "top_alternatives": [{"token": ",", "logprob": -0.845, "probability": 0.430}, {"token": " where", "logprob": -1.523, "probability": 0.218}], "entropy": 2.35},
+        {"token": " dragons", "logprob": -2.812, "probability": 0.060, "top_alternatives": [{"token": " the", "logprob": -0.623, "probability": 0.536}, {"token": " dragons", "logprob": -2.812, "probability": 0.060}], "entropy": 2.68}
+      ]
+    },
+    "2.0": {
+      "prompt": "Once upon a time",
+      "generated_text": " quantum jellyfish orchestrated symphonies inside forgotten teapots while mathematical ghosts debated the philosophy of invisible sandwiches across seventeen parallel dimensions.",
+      "tokens": [
+        {"token": " quantum", "logprob": -4.234, "probability": 0.015, "top_alternatives": [{"token": " in", "logprob": -1.234, "probability": 0.291}, {"token": " quantum", "logprob": -4.234, "probability": 0.015}], "entropy": 3.45},
+        {"token": " jelly", "logprob": -5.123, "probability": 0.006, "top_alternatives": [{"token": " a", "logprob": -0.845, "probability": 0.430}, {"token": " jelly", "logprob": -5.123, "probability": 0.006}], "entropy": 3.78},
+        {"token": "fish", "logprob": -0.523, "probability": 0.593, "top_alternatives": [{"token": "fish", "logprob": -0.523, "probability": 0.593}, {"token": "beans", "logprob": -2.345, "probability": 0.096}], "entropy": 1.25},
+        {"token": " orchestrated", "logprob": -3.812, "probability": 0.022, "top_alternatives": [{"token": " and", "logprob": -1.234, "probability": 0.291}, {"token": " orchestrated", "logprob": -3.812, "probability": 0.022}], "entropy": 3.12},
+        {"token": " symph", "logprob": -2.234, "probability": 0.107, "top_alternatives": [{"token": " the", "logprob": -0.845, "probability": 0.430}, {"token": " symph", "logprob": -2.234, "probability": 0.107}], "entropy": 2.95}
+      ]
+    }
+  }
+}

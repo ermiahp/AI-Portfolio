@@ -1,0 +1,136 @@
+{
+  "prompt": "Once upon a time",
+  "generated_text": " in a land far away, there lived a wise old wizard who spent his days studying the ancient arts of magic and alchemy. He was known throughout the kingdom for his ability to transform ordinary metals into gold.",
+  "tokens": [
+    {
+      "token": " in",
+      "logprob": -0.523,
+      "probability": 0.593,
+      "top_alternatives": [
+        {"token": " in", "logprob": -0.523, "probability": 0.593},
+        {"token": ",", "logprob": -1.245, "probability": 0.288},
+        {"token": " there", "logprob": -2.812, "probability": 0.060},
+        {"token": " long", "logprob": -3.445, "probability": 0.032},
+        {"token": " the", "logprob": -4.112, "probability": 0.016}
+      ],
+      "entropy": 1.12
+    },
+    {
+      "token": " a",
+      "logprob": -0.182,
+      "probability": 0.834,
+      "top_alternatives": [
+        {"token": " a", "logprob": -0.182, "probability": 0.834},
+        {"token": " the", "logprob": -2.345, "probability": 0.096},
+        {"token": " an", "logprob": -3.112, "probability": 0.044},
+        {"token": " this", "logprob": -4.567, "probability": 0.010},
+        {"token": " ancient", "logprob": -5.234, "probability": 0.005}
+      ],
+      "entropy": 0.65
+    },
+    {
+      "token": " land",
+      "logprob": -0.845,
+      "probability": 0.430,
+      "top_alternatives": [
+        {"token": " land", "logprob": -0.845, "probability": 0.430},
+        {"token": " kingdom", "logprob": -1.523, "probability": 0.218},
+        {"token": " small", "logprob": -1.945, "probability": 0.143},
+        {"token": " village", "logprob": -2.234, "probability": 0.107},
+        {"token": " world", "logprob": -2.812, "probability": 0.060}
+      ],
+      "entropy": 1.45
+    },
+    {
+      "token": " far",
+      "logprob": -0.312,
+      "probability": 0.732,
+      "top_alternatives": [
+        {"token": " far", "logprob": -0.312, "probability": 0.732},
+        {"token": " of", "logprob": -1.845, "probability": 0.158},
+        {"token": " filled", "logprob": -3.234, "probability": 0.039},
+        {"token": " beyond", "logprob": -3.567, "probability": 0.028},
+        {"token": " not", "logprob": -4.123, "probability": 0.016}
+      ],
+      "entropy": 0.88
+    },
+    {
+      "token": " away",
+      "logprob": -0.045,
+      "probability": 0.956,
+      "top_alternatives": [
+        {"token": " away", "logprob": -0.045, "probability": 0.956},
+        {"token": ",", "logprob": -3.523, "probability": 0.030},
+        {"token": " from", "logprob": -5.812, "probability": 0.003},
+        {"token": " far", "logprob": -6.234, "probability": 0.002},
+        {"token": " beyond", "logprob": -6.567, "probability": 0.001}
+      ],
+      "entropy": 0.22
+    },
+    {
+      "token": ",",
+      "logprob": -0.234,
+      "probability": 0.791,
+      "top_alternatives": [
+        {"token": ",", "logprob": -0.234, "probability": 0.791},
+        {"token": " there", "logprob": -1.812, "probability": 0.163},
+        {"token": ".", "logprob": -3.945, "probability": 0.019},
+        {"token": " lived", "logprob": -4.567, "probability": 0.010},
+        {"token": " a", "logprob": -5.234, "probability": 0.005}
+      ],
+      "entropy": 0.72
+    },
+    {
+      "token": " there",
+      "logprob": -0.112,
+      "probability": 0.894,
+      "top_alternatives": [
+        {"token": " there", "logprob": -0.112, "probability": 0.894},
+        {"token": " a", "logprob": -2.523, "probability": 0.080},
+        {"token": " in", "logprob": -4.812, "probability": 0.008},
+        {"token": " the", "logprob": -5.234, "probability": 0.005},
+        {"token": " where", "logprob": -5.567, "probability": 0.004}
+      ],
+      "entropy": 0.45
+    },
+    {
+      "token": " lived",
+      "logprob": -0.067,
+      "probability": 0.935,
+      "top_alternatives": [
+        {"token": " lived", "logprob": -0.067, "probability": 0.935},
+        {"token": " was", "logprob": -2.945, "probability": 0.053},
+        {"token": " existed", "logprob": -5.812, "probability": 0.003},
+        {"token": " once", "logprob": -6.234, "probability": 0.002},
+        {"token": " dwelt", "logprob": -6.567, "probability": 0.001}
+      ],
+      "entropy": 0.32
+    },
+    {
+      "token": " a",
+      "logprob": -0.023,
+      "probability": 0.977,
+      "top_alternatives": [
+        {"token": " a", "logprob": -0.023, "probability": 0.977},
+        {"token": " an", "logprob": -3.945, "probability": 0.019},
+        {"token": " the", "logprob": -6.812, "probability": 0.001},
+        {"token": " one", "logprob": -7.234, "probability": 0.001},
+        {"token": " two", "logprob": -8.567, "probability": 0.0002}
+      ],
+      "entropy": 0.12
+    },
+    {
+      "token": " wise",
+      "logprob": -1.845,
+      "probability": 0.158,
+      "top_alternatives": [
+        {"token": " young", "logprob": -1.234, "probability": 0.291},
+        {"token": " wise", "logprob": -1.845, "probability": 0.158},
+        {"token": " beautiful", "logprob": -1.945, "probability": 0.143},
+        {"token": " brave", "logprob": -2.234, "probability": 0.107},
+        {"token": " kind", "logprob": -2.523, "probability": 0.080}
+      ],
+      "entropy": 2.15
+    }
+  ]
+}

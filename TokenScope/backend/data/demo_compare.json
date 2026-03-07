@@ -1,0 +1,29 @@
+{
+  "prompt": "Explain quantum computing in one sentence",
+  "results": [
+    {
+      "model_name": "gpt-4o-mini",
+      "response_text": "Quantum computing harnesses the principles of quantum mechanics, such as superposition and entanglement, to process information in ways that classical computers cannot, enabling the solving of certain complex problems exponentially faster.",
+      "token_count": 38,
+      "latency_ms": 823.45,
+      "estimated_cost_usd": 0.0000228,
+      "error": null
+    },
+    {
+      "model_name": "claude-3-haiku",
+      "response_text": "Quantum computing leverages quantum mechanical phenomena like superposition and entanglement to perform computations on quantum bits (qubits) that can exist in multiple states simultaneously, potentially solving certain problems exponentially faster than classical computers.",
+      "token_count": 42,
+      "latency_ms": 645.12,
+      "estimated_cost_usd": 0.0000525,
+      "error": null
+    },
+    {
+      "model_name": "gpt2-local",
+      "response_text": "Quantum computing is a new type of computer that uses quantum mechanics to solve problems that are too complex for classical computers to solve in a reasonable amount of time, and it is expected to revolutionize the field of computing",
+      "token_count": 45,
+      "latency_ms": 1245.78,
+      "estimated_cost_usd": 0.0,
+      "error": null
+    }
+  ]
+}
