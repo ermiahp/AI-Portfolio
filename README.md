@@ -323,3 +323,53 @@ Prompt Change
 **Tech:** FastAPI · Next.js · RAGAS · DeepEval · LLM-as-Judge · PostgreSQL · GitHub Actions integration
 
 > 💡 **Why this matters:** Models drift. Providers update behavior. Prompts break. I catch it *before* users do.
+
+---
+
+## Tech Stack At a Glance
+
+| Layer | Technologies |
+|-------|-------------|
+| **Backend** | Python · FastAPI · asyncio |
+| **Frontend** | Next.js 14 · TypeScript · Tailwind · shadcn/ui · Three.js · recharts |
+| **LLM Providers** | Claude 3.5 Sonnet · GPT-4o · Ollama (local) |
+| **Vector DB** | Qdrant |
+| **Storage** | PostgreSQL · Redis |
+| **ML/NLP** | HuggingFace Transformers · sentence-transformers · tiktoken · spaCy |
+| **Evals** | RAGAS · DeepEval · Custom LLM-as-Judge |
+| **Infra** | Docker Compose · GitHub Actions · Railway / Fly.io |
+
+---
+
+## Quick Start (Any Project)
+
+```bash
+# Clone the repo
+git clone https://github.com/ermiahassanpour/ai-engineering-portfolio.git
+cd ai-engineering-portfolio
+
+# Pick a project
+cd tokenscope  # or docmind, flowforge, pulseai, guardbench
+
+# Configure
+cp .env.example .env   # Add your API keys
+
+# Run
+docker-compose up
+
+# Open
+# → http://localhost:3000
+```
+
+---
+
+## What This Portfolio Proves
+
+| What most people build | What I build |
+|----------------------|-------------|
+| "Chat with your PDF" | A RAG engine with hybrid search, re-ranking, citations, and a retrieval debugger |
+| A chatbot | A system that decides whether to use a workflow or an agent — and proves the tradeoff with data |
+| Nothing for monitoring | A full observability platform with SDK, cost tracking, anomaly detection, and A/B testing |
+| Manual testing | An automated eval pipeline with drift detection and CI/CD gating |
+| API calls | An interactive visualizer that teaches transformer internals |
+
