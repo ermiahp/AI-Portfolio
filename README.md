@@ -104,3 +104,55 @@ graph TB
 **Tech:** FastAPI · Next.js · tiktoken · HuggingFace Transformers · Three.js · GPT-2 (local) · OpenAI logprobs
 
 > 💡 **Why this matters:** I don't just call APIs — I understand the transformer architecture well enough to *teach it visually*.
+
+---
+
+## 📚 DocMind
+
+### *"This is how real companies make AI useful."*
+
+**A production RAG engine with hybrid search, cross-encoder re-ranking, source citations, and a retrieval debugger** that shows exactly why each chunk was selected.
+
+<table>
+<tr>
+<td width="50%">
+
+**What You'll See:**
+
+- 📄 **Multi-format Ingestion** — PDF, Markdown, HTML, URLs with auto-detection
+- 🧩 **Token-Aware Chunking** — Splits by token count, respects paragraph boundaries, never cuts mid-sentence
+- 🔍 **Hybrid Search** — Dense (embedding) + Sparse (BM25) with Reciprocal Rank Fusion
+- 🎯 **Cross-Encoder Re-ranking** — Second-pass precision ranking on top of first-pass recall
+- 🔗 **Source Citations** — Every claim links to the exact chunk, page, and section
+- ✅ **Groundedness Checker** — Post-generation verification that answers are supported by retrieved context
+- 🛠️ **Retrieval Debugger** — Step-by-step visualization of the full retrieval pipeline
+
+</td>
+<td width="50%">
+
+**Architecture:**
+
+```mermaid
+graph TB
+    A[Document Upload] --> B[Parser]
+    B --> C[Token-Aware Chunker]
+    C --> D[Embeddings]
+    D --> E[(Qdrant)]
+    F[User Query] --> G[Query Expander]
+    G --> H[Dense Search]
+    G --> I[BM25 Sparse]
+    H --> J[Hybrid Merger]
+    I --> J
+    J --> K[Cross-Encoder Re-Ranker]
+    K --> L[Context Builder]
+    L --> M[LLM + Citations]
+    M --> N[Groundedness Check]
+```
+
+</td>
+</tr>
+</table>
+
+**Tech:** FastAPI · Next.js · Qdrant · PostgreSQL · sentence-transformers · ms-marco-MiniLM · tiktoken · PyMuPDF
+
+> 💡 **Why this matters:** When the RAG gives a wrong answer, I don't guess — I open the debugger and trace exactly where retrieval broke down.
