@@ -16,3 +16,18 @@
 [TokenScope](#-tokenscope) · [DocMind](#-docmind) · [FlowForge](#-flowforge) · [PulseAI](#-pulseai) · [GuardBench](#-guardbench)
 
 </div>
+
+---
+
+## The Problem With Most AI Portfolios
+
+Everyone can call an API. Everyone has a "chat with your PDF" project.
+
+The **leverage** — and the **compensation** — lives in the systems *around* the prompt:
+
+- How do you **monitor** 10,000 LLM calls/day and catch a cost spike before it hits $500?
+- How do you **prove** your RAG pipeline didn't regress after a model update?
+- How do you **decide** whether a task needs an agent or a deterministic workflow?
+- How do you **debug** why the retriever pulled the wrong chunks?
+
+**These 5 projects answer those questions with running code, not blog posts.**
