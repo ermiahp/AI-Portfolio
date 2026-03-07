@@ -1,12 +1,12 @@
 import type { TokenType } from "./types";
 
 export const TOKEN_COLORS: Record<TokenType, string> = {
-  word_start: "bg-blue-500/20 text-blue-300 border-blue-500/30",
-  subword: "bg-purple-500/20 text-purple-300 border-purple-500/30",
-  punctuation: "bg-orange-500/20 text-orange-300 border-orange-500/30",
-  special: "bg-red-500/20 text-red-300 border-red-500/30",
-  whitespace: "bg-gray-500/20 text-gray-300 border-gray-500/30",
-  number: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
+  word_start: "bg-blue-500/20 text-blue-700 dark:text-blue-300 border-blue-500/30",
+  subword: "bg-purple-500/20 text-purple-700 dark:text-purple-300 border-purple-500/30",
+  punctuation: "bg-orange-500/20 text-orange-700 dark:text-orange-300 border-orange-500/30",
+  special: "bg-red-500/20 text-red-700 dark:text-red-300 border-red-500/30",
+  whitespace: "bg-gray-500/20 text-gray-700 dark:text-gray-300 border-gray-500/30",
+  number: "bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border-emerald-500/30",
 };
 
 export const TOKEN_DOT_COLORS: Record<TokenType, string> = {
